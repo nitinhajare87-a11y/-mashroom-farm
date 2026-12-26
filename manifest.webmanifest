@@ -1,0 +1,9 @@
+{
+  "name": "Nalawade Mushroom Farm SCADA - Gimvi",
+  "short_name": "Gimvi Mushroom SCADA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e9eff4",
+  "theme_color": "#10253c",
+  "icons": [{"src": "hajare_logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]
+}
